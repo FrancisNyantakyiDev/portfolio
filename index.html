@@ -4,96 +4,104 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>FN Dev</title>
-    <link rel="shortcut icon" href="images/logo.svg" type="svg+xml" />
-    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="assets/images/logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
     <header>
       <!-- BRAND LOGO -->
-      <div class="logo">
-        <img src="./images/logo.svg" alt="logo image" />
-      </div>
-
-      <!-- MENU ICON -->
-      <div class="menu-icon" id="menu-icon">
-        <img src="./images/menu-icon.svg" alt="Menu" />
+      <div id="logo" class="logo">
+        <img src="/assets/images/logo.svg" alt="logo image" />
       </div>
 
       <!-- PAGE NAVIGATION -->
-      <nav id="nav-container" class="nav-container">
-        <ul class="nav-items">
-          <li data-target="home">Home</li>
-          <li data-target="projects">Projects</li>
-          <li data-target="about">About</li>
-          <li data-target="contact">Contact</li>
-        </ul>
+      <nav>
+        <div class="nav-container">
+          <p id="projects">Projects</p>
+        </div>
       </nav>
     </header>
 
+    <!-- CONTENTS -->
     <main>
-      <!-- CONTENTS -->
+      <h1 class="top-message">Welcome</h1>
 
-      <!-- HOME -->
-      <section></section>
-
-      <!-- PROJECTS -->
-      <section></section>
-
-      <!-- ABOUT -->
-      <section id="about" class="owner">
-        <div id="owner-image" class="owner-image">
+      <!-- HERO -->
+      <section class="hero">
+        <div class="developer">
           <div id="image-viewer" class="image-viewer">
-            <img src="./images/francis.JPG" alt="Francis" />
+            <img
+              id="developer-image"
+              src="/assets/images/francis.JPG"
+              alt="Francis"
+            />
+          </div>
+
+          <div class="developer-info">
+            <h2>I am Francis Nyantakyi</h2>
+
+            <p>
+              A Full Stack Web Developer. I Like Solving Problems With
+              Technology and Building Stuff.
+            </p>
           </div>
         </div>
-        <h1>Francis Nyantakyi</h1>
+
+        <div class="card more">
+          <p>More</p>
+        </div>
+
+        <!-- MORE INFO -->
+        <div class="more-info">
+          <!-- EDUCATION -->
+          <div class="card education">
+            <h2>Education</h2>
+            <p>
+              Currently pursuing B.Sc. Infomation Technology Education (Level
+              300) at USTED in Ashanti Region,Kumasi, Ghana.
+            </p>
+          </div>
+
+          <!-- DEV STACK -->
+          <div class="card dev-stack">
+            <h2>Dev Stack</h2>
+            <p>
+              <span class="text-deco">- </span>Frontend: HTML, CSS, JavaScript,
+              Frameworks (React)
+            </p>
+            <p><span class="text-deco">- </span>Backend: Node.js</p>
+            <p><span class="text-deco">- </span>Database: MySQL, MongoDB</p>
+            <p><span class="text-deco">- </span>Tools: Figma, Inkscape</p>
+          </div>
+
+          <!-- CONTACT -->
+          <div class="card contact">
+            <h2>Contact</h2>
+
+            <div class="contact-platforms">
+              <a href="#"><img src="" alt="Gmail" /></a>
+              <a href="#"><img src="" alt="Linkedin" /></a>
+            </div>
+          </div>
+        </div>
       </section>
 
-      <section class="card about">
-        <h2>About Me</h2>
-        <p>
-          I’m a Full-Stack Developer with a strong focus on building scalable
-          web applications and websites.
-        </p>
-      </section>
+      <!-- PROJECTS -->
+      <section class="projects">
+        <p>Finished Projects</p>
 
-      <section class="card more">
-        <p>More</p>
+        <!-- PROJECT IMAGES -->
+        <div class="card projects-container"></div>
       </section>
-
-      <section class="card education">
-        <h2>Education</h2>
-        <p>
-          Currently pursuing B.Sc. Infomation Technology Education (Level 300)
-          at USTED in Ashanti Region,Kumasi, Ghana.
-        </p>
-      </section>
-
-      <section class="card dev-stack">
-        <h2>Dev Stack</h2>
-        <p><span>- </span>Frontend: HTML, CSS, JavaScript</p>
-        <p><span>- </span>Backend: Node.js (Express.js and others)</p>
-        <p><span>- </span>Database: MySQL, MongoDB</p>
-        <p><span>- </span>Tools: Figma, Inkscape</p>
-      </section>
-
-      <section class="card extras">
-        <h2>Extras</h2>
-        <p>At my leisure time like to make YouTube Videos</p>
-        <h3>Media Stack</h3>
-        <p><span>- </span>Editing: Kdenlive</p>
-        <p><span>- </span>Motion Graphics: Friction</p>
-        <p><span>- </span>3D: Blender</p>
-        <p><span>- </span>Audio: Audacity</p>
-        <p></p>
-      </section>
-
-      <!-- CONTACT -->
-      <section id="contact"></section>
     </main>
 
-    <footer><p>&copy; 2026. All rights reserved.</p></footer>
+    <footer>
+      <p>
+        &copy; <span id="current-year"></span> Francis Nyantakyi. All rights
+        reserved.
+      </p>
+    </footer>
 
-    <script src="crtl.js"></script>
+    <script src="/js/ctrl.js"></script>
   </body>
 </html>

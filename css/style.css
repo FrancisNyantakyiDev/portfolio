@@ -1,0 +1,244 @@
+/* All */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --main-color: #ff7f00ff;
+  --bg: #1a1a1a;
+  --second-bg: #2c2c2c;
+  --text-color: #f5f5f5;
+  --accent-color: #ec6e4c;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  background-color: var(--bg);
+  color: var(--text-color);
+}
+
+h2 {
+  color: var(--main-color);
+}
+
+.text-deco {
+  color: var(--accent-color);
+  font-weight: bold;
+}
+
+/* HEADER */
+header {
+  background: var(--bg);
+  padding: 10px 10px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid var(--main-color);
+  position: sticky;
+  top: 0;
+  z-index: 2;
+}
+
+/* BRAND LOGO */
+.logo {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.logo img {
+  height: 45px;
+}
+
+/* PAGE NAVIGATION */
+.nav-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-container p {
+  color: var(--text-color);
+  border-radius: 12px;
+  padding: 10px;
+  background-color: var(--main-color);
+}
+
+.nav-container p:active {
+  background-color: #d46a00;
+}
+
+/* CONTENTS */
+main {
+  display: block;
+  gap: 10px;
+  padding: 10px;
+}
+
+.top-message {
+  text-align: center;
+  padding: 20px;
+}
+
+/* INTRO */
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.developer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.image-viewer {
+  display: flex;
+  justify-content: center;
+  border: 2px solid var(--main-color);
+  border-radius: 50%;
+  height: 100px;
+  width: 100px;
+  overflow: hidden;
+}
+
+.image-viewer img {
+  border-radius: 20px;
+  height: 100px;
+}
+
+.image-viewer-full {
+  position: fixed;
+  z-index: 10;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #00000057;
+  backdrop-filter: blur(5px);
+}
+
+.image-viewer-full img {
+  height: 70%;
+  border-radius: 12px;
+  animation: pop-up 0.2s ease-in;
+}
+
+/* POP UP ANIMATION */
+@keyframes pop-up {
+  from {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.developer-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.card {
+  display: block;
+  background-color: var(--second-bg);
+  padding: 10px;
+  border-radius: 12px;
+  width: 100%;
+}
+
+.more p {
+  text-align: center;
+}
+
+/* MORE INFO */
+.more-info {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+}
+
+/* CONTACT */
+.contact-platforms {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+}
+.contact-platforms a {
+  text-decoration: none;
+}
+
+.contact-platforms img {
+  width: 50px;
+}
+
+.contact-platforms img:active {
+  opacity: 70%;
+}
+
+/* PROJECTS */
+.projects {
+  padding: 10px;
+}
+
+.projects p {
+  text-align: center;
+}
+
+/* PROJECT IMAGES */
+.projects-container {
+  margin: 10px;
+}
+
+/* FOOTER */
+footer p {
+  text-align: center;
+  font-size: 14px;
+}
+
+/* LARGE SCREEN */
+@media screen and (min-width: 768px) {
+  /* BRAND LOGO */
+  #logo {
+    cursor: pointer;
+  }
+
+  /* PAGE NAVIGATION */
+  .nav-container p {
+    cursor: pointer;
+  }
+
+  .nav-container p:hover {
+    opacity: 90%;
+  }
+
+  /* MORE INFO */
+  .more-info {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    height: 100%;
+  }
+
+  .contact-platforms img:hover {
+    opacity: 50%;
+  }
+}
