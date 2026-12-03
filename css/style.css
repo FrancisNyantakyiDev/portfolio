@@ -28,55 +28,6 @@ h2 {
   font-weight: bold;
 }
 
-/* HEADER */
-header {
-  background: var(--bg);
-  padding: 10px 10px;
-  display: flex;
-  flex-direction: row;
-  justify-content: space-between;
-  align-items: center;
-  border-bottom: 2px solid var(--main-color);
-  position: sticky;
-  top: 0;
-  z-index: 2;
-}
-
-/* BRAND LOGO */
-.logo {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  border-radius: 50%;
-  overflow: hidden;
-  border: 2px solid white;
-}
-
-.logo img {
-  height: 45px;
-}
-
-/* PAGE NAVIGATION */
-.nav-container {
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  gap: 10px;
-}
-
-.nav-container p {
-  color: var(--main-color);
-  border-radius: 12px;
-  padding: 10px;
-  background-color: black;
-  border: 1px solid white;
-}
-
-.nav-container p:active {
-  background-color: white;
-}
-
 /* CONTENTS */
 main {
   display: block;

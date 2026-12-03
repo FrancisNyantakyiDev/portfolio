@@ -1,16 +1,3 @@
-// PAGE NAVIGATION
-const logo = document.getElementById("logo");
-
-logo.addEventListener("click", () => {
-  window.location = "/index.html";
-});
-
-const projects = document.getElementById("projects");
-
-projects.addEventListener("click", () => {
-  window.location = "/pages/projects.html";
-});
-
 // IMAGE VIEWER
 const developerImage = document.getElementById("developer-image");
 const imageViewer = document.getElementById("image-viewer");
