@@ -2,13 +2,13 @@
 const logo = document.getElementById("logo");
 
 logo.addEventListener("click", () => {
-  window.location = "../index.html";
+  window.location = "/index.html";
 });
 
 const projects = document.getElementById("projects");
 
 projects.addEventListener("click", () => {
-  window.location = "../pages/projects.html";
+  window.location = "/pages/projects.html";
 });
 
 // IMAGE VIEWER
