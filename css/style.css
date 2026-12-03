@@ -50,6 +50,7 @@ header {
   align-items: center;
   border-radius: 50%;
   overflow: hidden;
+  border: 2px solid white;
 }
 
 .logo img {
@@ -65,14 +66,15 @@ header {
 }
 
 .nav-container p {
-  color: var(--text-color);
+  color: var(--main-color);
   border-radius: 12px;
   padding: 10px;
-  background-color: var(--main-color);
+  background-color: black;
+  border: 1px solid white;
 }
 
 .nav-container p:active {
-  background-color: #d46a00;
+  background-color: white;
 }
 
 /* CONTENTS */
@@ -227,7 +229,11 @@ footer p {
   }
 
   .nav-container p:hover {
-    opacity: 90%;
+    background-color: white;
+  }
+
+  .nav-container p:active {
+    opacity: 80%;
   }
 
   /* MORE INFO */
